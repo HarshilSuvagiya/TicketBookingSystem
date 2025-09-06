@@ -1,0 +1,16 @@
+═══════════════════════════════════════
+                YOUR TICKET               
+═══════════════════════════════════════
+Ticket ID    : 31
+Event/Movie  : PYC NAVRATRI 2025
+Date         : 2025-09-23
+Time         : 08:00:00
+Seat Number  : 2C
+Seat Type    : Gold
+Price        : ₹300.00
+Payment Mode : Card
+Customer     : Yash
+Booking Time : 21-08-2025 15:15:07
+═══════════════════════════════════════
+        Thank you for booking!          
+═══════════════════════════════════════

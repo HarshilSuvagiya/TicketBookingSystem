@@ -1,0 +1,16 @@
+═══════════════════════════════════════
+                YOUR TICKET               
+═══════════════════════════════════════
+Ticket ID    : 34
+Event/Movie  : ZenRun
+Date         : 2025-08-24
+Time         : 04:00:00
+Seat Number  : 1A
+Seat Type    : Platinum
+Price        : ₹400.00
+Payment Mode : Card
+Customer     : Yash
+Booking Time : 22-08-2025 08:52:31
+═══════════════════════════════════════
+        Thank you for booking!          
+═══════════════════════════════════════

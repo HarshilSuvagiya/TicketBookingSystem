@@ -1,0 +1,16 @@
+═══════════════════════════════════════
+                YOUR TICKET               
+═══════════════════════════════════════
+Ticket ID    : 35
+Event/Movie  : Mahavatar Narsimha
+Date         : 2025-07-25
+Time         : 03:15:00
+Seat Number  : 1B
+Seat Type    : Gold
+Price        : ₹300.00
+Payment Mode : Card
+Customer     : Yash
+Booking Time : 22-08-2025 09:32:11
+═══════════════════════════════════════
+        Thank you for booking!          
+═══════════════════════════════════════

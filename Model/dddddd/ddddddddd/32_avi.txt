@@ -1,0 +1,16 @@
+═══════════════════════════════════════
+                YOUR TICKET               
+═══════════════════════════════════════
+Ticket ID    : 32
+Event/Movie  : PYC NAVRATRI 2025
+Date         : 2025-09-23
+Time         : 08:00:00
+Seat Number  : 1A
+Seat Type    : Platinum
+Price        : ₹400.00
+Payment Mode : UPI
+Customer     : avi
+Booking Time : 21-08-2025 22:00:17
+═══════════════════════════════════════
+        Thank you for booking!          
+═══════════════════════════════════════

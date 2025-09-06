@@ -1,0 +1,16 @@
+═══════════════════════════════════════
+                YOUR TICKET               
+═══════════════════════════════════════
+Ticket ID    : 36
+Event/Movie  : War 2
+Date         : 2025-08-14
+Time         : 06:00:00
+Seat Number  : 1A
+Seat Type    : Platinum
+Price        : ₹500.00
+Payment Mode : UPI
+Customer     : Yash
+Booking Time : 22-08-2025 09:45:59
+═══════════════════════════════════════
+        Thank you for booking!          
+═══════════════════════════════════════
